@@ -1,0 +1,9 @@
+[{
+  "modid": "betterhitreg",
+  "name": "BetterHitreg",
+  "description": "Client-side mod that registers your hits instantly (hurt flash + hurt sound) instead of waiting for the server. Use /hitreg to configure.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "authorList": ["Port of BetterHitreg by Jass (Apache-2.0)"],
+  "url": "https://modrinth.com/mod/betterhitreg"
+}]
